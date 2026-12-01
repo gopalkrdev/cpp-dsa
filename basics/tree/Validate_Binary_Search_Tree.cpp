@@ -2,7 +2,6 @@
 #include <climits>
 using namespace std;
 
-// Node Structure
 struct Node {
     int data;
     Node* left;
@@ -15,7 +14,6 @@ struct Node {
     }
 };
 
-// Validate BST using Range
 bool isValidBST(Node* root, long long minValue, long long maxValue) {
 
     // Empty tree is a valid BST
