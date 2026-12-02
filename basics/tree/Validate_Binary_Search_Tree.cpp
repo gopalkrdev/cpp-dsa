@@ -16,17 +16,14 @@ struct Node {
 
 bool isValidBST(Node* root, long long minValue, long long maxValue) {
 
-    // Empty tree is a valid BST
     if (root == nullptr) {
         return true;
     }
 
-    // Check current node value
     if (root->data <= minValue || root->data >= maxValue) {
         return false;
     }
 
-    // Check left and right subtrees
     return isValidBST(root->left, minValue, root->data) &&
            isValidBST(root->right, root->data, maxValue);
 }
