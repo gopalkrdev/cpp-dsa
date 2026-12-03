@@ -30,7 +30,6 @@ bool isValidBST(Node* root, long long minValue, long long maxValue) {
 
 int main() {
 
-    // Creating Binary Tree
     Node* root = new Node(50);
 
     root->left = new Node(30);
@@ -42,7 +41,6 @@ int main() {
     root->right->left = new Node(60);
     root->right->right = new Node(80);
 
-    // Validate BST
     if (isValidBST(root, LLONG_MIN, LLONG_MAX)) {
         cout << "Valid Binary Search Tree";
     }
