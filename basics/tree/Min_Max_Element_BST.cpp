@@ -29,7 +29,6 @@ Node* insert(Node* root, int value) {
     return root;
 }
 
-// Find Minimum Element
 int findMinimum(Node* root) {
 
     if (root == nullptr) {
@@ -43,7 +42,6 @@ int findMinimum(Node* root) {
     return root->data;
 }
 
-// Find Maximum Element
 int findMaximum(Node* root) {
 
     if (root == nullptr) {
