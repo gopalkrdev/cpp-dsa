@@ -59,7 +59,6 @@ int main() {
 
     Node* root = nullptr;
 
-    // Creating BST
     root = insert(root, 50);
     insert(root, 30);
     insert(root, 70);
