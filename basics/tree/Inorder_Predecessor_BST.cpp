@@ -27,7 +27,6 @@ Node* insert(Node* root, int value) {
     return root;
 }
 
-// Find maximum node
 Node* findMax(Node* root) {
     while (root != nullptr && root->right != nullptr) {
         root = root->right;
@@ -36,7 +35,6 @@ Node* findMax(Node* root) {
     return root;
 }
 
-// Find Inorder Predecessor
 Node* inorderPredecessor(Node* root, int key) {
     Node* current = root;
     Node* predecessor = nullptr;
