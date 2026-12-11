@@ -39,7 +39,6 @@ Node* inorderPredecessor(Node* root, int key) {
     Node* current = root;
     Node* predecessor = nullptr;
 
-    // Search for the given key
     while (current != nullptr && current->data != key) {
 
         if (key > current->data) {
@@ -51,7 +50,6 @@ Node* inorderPredecessor(Node* root, int key) {
         }
     }
 
-    // Key does not exist
     if (current == nullptr) {
         return nullptr;
     }
