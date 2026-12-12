@@ -54,12 +54,10 @@ Node* inorderPredecessor(Node* root, int key) {
         return nullptr;
     }
 
-    // Case 1: Left subtree exists
     if (current->left != nullptr) {
         return findMax(current->left);
     }
 
-    // Case 2: No left subtree
     return predecessor;
 }
 
