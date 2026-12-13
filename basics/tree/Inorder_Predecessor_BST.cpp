@@ -61,7 +61,6 @@ Node* inorderPredecessor(Node* root, int key) {
     return predecessor;
 }
 
-// Inorder traversal
 void inorder(Node* root) {
     if (root == nullptr) {
         return;
