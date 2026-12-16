@@ -15,12 +15,10 @@ struct Node {
 
 Node* deleteLeafNodes(Node* root) {
 
-    // Base case
     if (root == nullptr) {
         return nullptr;
     }
 
-    // Check if current node is a leaf
     if (root->left == nullptr && root->right == nullptr) {
         delete root;
         return nullptr;
