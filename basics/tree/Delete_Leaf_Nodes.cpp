@@ -24,14 +24,12 @@ Node* deleteLeafNodes(Node* root) {
         return nullptr;
     }
 
-    // Recursively process left and right subtrees
     root->left = deleteLeafNodes(root->left);
     root->right = deleteLeafNodes(root->right);
 
     return root;
 }
 
-// Inorder traversal
 void inorder(Node* root) {
     if (root == nullptr) {
         return;
