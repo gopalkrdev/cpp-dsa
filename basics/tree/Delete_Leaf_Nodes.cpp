@@ -40,10 +40,8 @@ void inorder(Node* root) {
     inorder(root->right);
 }
 
-// Main function
 int main() {
 
-    // Creating Binary Tree
     Node* root = new Node(1);
 
     root->left = new Node(2);
