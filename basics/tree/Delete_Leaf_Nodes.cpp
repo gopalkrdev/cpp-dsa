@@ -55,7 +55,6 @@ int main() {
     cout << "Original Tree (Inorder): ";
     inorder(root);
 
-    // Delete leaf nodes
     root = deleteLeafNodes(root);
 
     cout << "\nAfter Deleting Leaf Nodes: ";
