@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// Node structure
 struct Node {
     int data;
     Node* left;
@@ -14,15 +13,12 @@ struct Node {
     }
 };
 
-// Count leaf nodes
 int countLeafNodes(Node* root) {
 
-    // Base case
     if (root == nullptr) {
         return 0;
     }
 
-    // Check if current node is a leaf
     if (root->left == nullptr && root->right == nullptr) {
         return 1;
     }
