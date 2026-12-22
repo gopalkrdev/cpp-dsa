@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-// Node structure
+
 struct Node {
     int data;
     Node* left;
@@ -13,7 +13,7 @@ struct Node {
     }
 };
 
-// Insert node in BST
+
 Node* insert(Node* root, int value) {
     if (root == nullptr) {
         return new Node(value);
