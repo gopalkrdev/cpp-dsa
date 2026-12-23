@@ -23,12 +23,10 @@ int countLeafNodes(Node* root) {
         return 1;
     }
 
-    // Count leaf nodes in left and right subtrees
     return countLeafNodes(root->left) +
            countLeafNodes(root->right);
 }
 
-// Inorder traversal
 void inorder(Node* root) {
     if (root == nullptr) {
         return;
@@ -39,10 +37,8 @@ void inorder(Node* root) {
     inorder(root->right);
 }
 
-// Main function
 int main() {
 
-    // Creating Binary Tree
     Node* root = new Node(1);
 
     root->left = new Node(2);
