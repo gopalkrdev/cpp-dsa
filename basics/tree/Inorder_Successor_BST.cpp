@@ -29,7 +29,6 @@ Node* insert(Node* root, int value) {
     return root;
 }
 
-// Find minimum node
 Node* findMin(Node* root) {
     while (root != nullptr && root->left != nullptr) {
         root = root->left;
@@ -38,7 +37,6 @@ Node* findMin(Node* root) {
     return root;
 }
 
-// Find Inorder Successor
 Node* inorderSuccessor(Node* root, int key) {
     Node* current = root;
     Node* successor = nullptr;
