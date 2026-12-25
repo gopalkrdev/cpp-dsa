@@ -41,7 +41,6 @@ Node* inorderSuccessor(Node* root, int key) {
     Node* current = root;
     Node* successor = nullptr;
 
-    // Search for the given key
     while (current != nullptr && current->data != key) {
 
         if (key < current->data) {
@@ -53,17 +52,14 @@ Node* inorderSuccessor(Node* root, int key) {
         }
     }
 
-    // Key does not exist
     if (current == nullptr) {
         return nullptr;
     }
 
-    // Case 1: Right subtree exists
     if (current->right != nullptr) {
         return findMin(current->right);
     }
 
-    // Case 2: No right subtree
     return successor;
 }
 
