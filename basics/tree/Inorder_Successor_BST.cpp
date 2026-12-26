@@ -63,7 +63,6 @@ Node* inorderSuccessor(Node* root, int key) {
     return successor;
 }
 
-// Inorder traversal
 void inorder(Node* root) {
     if (root == nullptr) {
         return;
@@ -74,7 +73,6 @@ void inorder(Node* root) {
     inorder(root->right);
 }
 
-// Main function
 int main() {
     Node* root = nullptr;
 
