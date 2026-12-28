@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// Node structure
 struct Node {
     int data;
     Node* left;
@@ -14,7 +13,6 @@ struct Node {
     }
 };
 
-// Count non-leaf nodes
 int countNonLeafNodes(Node* root) {
 
     // Base case: Empty tree
