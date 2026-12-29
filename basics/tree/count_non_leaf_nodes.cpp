@@ -15,12 +15,10 @@ struct Node {
 
 int countNonLeafNodes(Node* root) {
 
-    // Base case: Empty tree
     if (root == nullptr) {
         return 0;
     }
 
-    // Leaf node condition
     if (root->left == nullptr && root->right == nullptr) {
         return 0;
     }
