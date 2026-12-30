@@ -23,12 +23,10 @@ int countNonLeafNodes(Node* root) {
         return 0;
     }
 
-    // Count current node and internal nodes of subtrees
     return 1 + countNonLeafNodes(root->left)
              + countNonLeafNodes(root->right);
 }
 
-// Inorder traversal
 void inorder(Node* root) {
     if (root == nullptr) {
         return;
