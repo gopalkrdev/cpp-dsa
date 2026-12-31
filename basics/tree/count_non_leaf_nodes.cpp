@@ -37,7 +37,6 @@ void inorder(Node* root) {
     inorder(root->right);
 }
 
-// Free allocated memory
 void deleteTree(Node* root) {
     if (root == nullptr) {
         return;
