@@ -51,7 +51,6 @@ void deleteTree(Node* root) {
 // Main function
 int main() {
 
-    // Creating Binary Tree
     Node* root = new Node(1);
 
     root->left = new Node(2);
@@ -68,7 +67,6 @@ int main() {
     cout << "\nTotal Non-Leaf Nodes: "
          << countNonLeafNodes(root) << endl;
 
-    // Release memory
     deleteTree(root);
 
     return 0;
