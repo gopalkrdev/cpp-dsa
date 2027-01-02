@@ -48,7 +48,6 @@ void deleteTree(Node* root) {
     delete root;
 }
 
-// Main function
 int main() {
 
     Node* root = new Node(1);
